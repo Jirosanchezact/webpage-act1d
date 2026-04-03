@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CCST | OFFICIAL CONTACT</title>
+    <style>
+        /* Basic reset para sa student project */
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #0b0b0b;
+            color: #ffffff;
+            font-family: 'Arial', sans-serif;
+            text-transform: uppercase;
+        }
+
+        /* Background image setup */
+        .bg-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.9)), 
+                        url('https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?q=80&w=2070&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+            z-index: -1;
+        }
+
+        /* Manual Navigation Bar */
+        .navbar {
+            height: 65px;
+            background-color: #000000;
+            border-bottom: 3px solid #2e7d32;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 40px;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo-box {
+            background-color: #2e7d32;
+            color: #000;
+            padding: 5px 15px;
+            font-weight: bold;
+            font-size: 22px;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-size: 13px;
+            font-weight: bold;
+            padding: 10px 15px;
+            margin-left: 5px;
+        }
+
+        .nav-links a:hover {
+            background-color: #2e7d32;
+            color: black;
+        }
+
+        .active-page {
+            border-bottom: 3px solid #2e7d32;
+        }
+
+        /* Hero Header */
+        .header-text {
+            padding: 60px 40px 20px;
+        }
+
+        .header-text h1 {
+            font-size: 55px;
+            margin: 0;
+        }
+
+        .highlight {
+            color: #2e7d32;
+        }
+
+        /* Contact Layout */
+        .contact-grid {
+            display: flex;
+            gap: 20px;
+            padding: 20px 40px 80px;
+        }
+
+        .info-side {
+            flex: 1.2;
+        }
+
+        .map-side {
+            flex: 0.8;
+            background: #111;
+            padding: 10px;
+            border: 1px solid #333;
+        }
+
+        /* Cards Style */
+        .contact-card {
+            background-color: rgba(20, 20, 20, 0.95);
+            border-left: 5px solid #2e7d32;
+            padding: 30px;
+            margin-bottom: 15px;
+        }
+
+        .label {
+            color: #2e7d32;
+            font-size: 12px;
+            font-weight: bold;
+            display: block;
+            margin-bottom: 10px;
+        }
+
+        .data {
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        .mail-link {
+            color: white;
+            text-decoration: none;
+        }
+
+        .mail-link:hover {
+            color: #2e7d32;
+        }
+
+        /* Footer */
+        .simple-footer {
+            background-color: #000;
+            padding: 40px;
+            border-top: 1px solid #222;
+            text-align: center;
+            font-size: 12px;
+            color: #666;
+        }
+
+        /* Phone Layout */
+        @media (max-width: 850px) {
+            .contact-grid {
+                flex-direction: column;
+            }
+            .nav-links {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="bg-overlay"></div>
+
+    <nav class="navbar">
+        <div style="display: flex; align-items: center;">
+            <div class="logo-box">CCST</div>
+            <span style="font-size: 10px; margin-left: 10px; opacity: 0.5;">ACT1D // CORE</span>
+        </div>
+        
+        <div class="nav-links">
+            <a href="index.html">HOME</a>
+            <a href="lagay mo dini">EVENTS</a>
+            <a href="lagay mo dini">ACADEMIC TRACK</a>
+            <a href="about.html">ABOUT US</a>
+            <a href="contact.html" class="active-page">CONTACT</a>
+        </div>
+    </nav>
+
+    <div class="header-text">
+        <p style="color: #2a6d2d; font-size: 12px; letter-spacing: 3px;">ESTABLISHED 2005</p>
+        <h1>CONTACT <span class="highlight">SUPPORT</span></h1>
+    </div>
+
+    <div class="contact-grid">
+        <div class="info-side">
+            <div class="contact-card">
+                <span class="label">LOCATION</span>
+                <div class="data">SNS BLDG, SAMSONVILLE SUBDIVISION<br>BARANGAY DAU, MABALACAT CITY</div>
+            </div>
+
+            <div class="contact-card">
+                <span class="label">HOTLINE MO MAMA MO</span>
+                <div class="data">(045) 624-0215</div>
+            </div>
+
+            <div style="display: flex; gap: 15px;">
+                <div class="contact-card" style="flex: 1;">
+                    <span class="label">EMAIL</span>
+                    <a href="mailto:clarkcollege@gmail.com" class="mail-link">OPEN MAILBOX</a>
+                </div>
+                <div class="contact-card" style="flex: 1;">
+                    <span class="label">NETWORK</span>
+                    <a href="https://www.facebook.com/clarkcollege2005" target="_blank" class="mail-link">FACEBOOK</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="map-side">
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d416.61229943911417!2d120.58690613348483!3d15.176283004939549!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3396ed8f97c56efb%3A0xf7c84f2cd26d1beb!2sClark%20College!5e0!3m2!1sen!2sph!4v1775116472907!5m2!1sen!2sph" 
+                width="100%" 
+                height="350" 
+                style="border:0; filter: grayscale(1) contrast(1.2);" 
+                allowfullscreen="" 
+                loading="lazy">
+            </iframe>
+            <p style="font-size: 10px; margin-top: 10px; opacity: 0.4; text-align: center;">[ SCHOOL LOCATION MAP ]</p>
+        </div>
+    </div>
+
+    <footer class="simple-footer">
+        <b style="color: white;">CLARK COLLEGE OF SCIENCE AND TECHNOLOGY</b><br>
+        SNS BLDG, SAMSONVILLE SUBDIVISION, DAU, MABALACAT CITY, PAMPANGA<br>
+        <div style="margin-top: 15px; opacity: 0.5;">2026 // ACT1D_STUDENT_PROJECT</div>
+    </footer>
+
+</body>
+</html>
